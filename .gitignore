@@ -1,0 +1,10 @@
+# Logs
+app.log
+app.log.*
+
+# Secrets
+mysql_config.py
+
+# Python cache
+__pycache__/
+*.pyc
